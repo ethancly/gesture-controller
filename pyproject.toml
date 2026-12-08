@@ -1,0 +1,16 @@
+[project]
+name = "gesture-controller"
+version = "0.1.0"
+description = "Webcam hand-pose recognition: MediaPipe landmarks + a PyTorch classifier"
+authors = [
+    { name = "Ethan Ly", email = "ethan.chong.ly@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mediapipe>=1.2.3",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "torch>=2.15.0",
+]
