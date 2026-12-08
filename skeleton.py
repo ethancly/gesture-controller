@@ -32,13 +32,13 @@ def open_camera(max_index=3):
         cap = cv2.VideoCapture(i)
         if not cap.isOpened():
             continue
-        for _ in range(10):  # let exposure settle
+        for _ in range(60):  # up to ~2 s: some webcams take a while to adjust exposure
             ok, frame = cap.read()
-        if ok and frame.mean() > 5:
-            print(f"Using camera {i}")
-            return cap
+            if ok and frame.mean() > 1:
+                print(f"Using camera {i}")
+                return cap
         cap.release()
-    raise SystemExit("No working camera found (check macOS camera permission).")
+    raise SystemExit("No working camera found (check camera permission, lighting, or lens cover).")
 
 
 def draw_skeleton(frame, hand_landmarks):
