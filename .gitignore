@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# local-only
+.claude/
+data/samples_backup_*.csv
+# MediaPipe's model is downloaded, not committed (see README)
+models/hand_landmarker.task
