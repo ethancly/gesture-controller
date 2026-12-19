@@ -4,7 +4,7 @@ Real-time hand-pose recognition from a laptop webcam. MediaPipe finds 21 hand la
 
 <!-- demo GIF goes here once recorded:  ![demo](results/demo.gif) -->
 
-I'm a data science student at UCSD, and I wanted to learn ML by building something I could physically interact with, rather than just analysis in a notebook. I've seen computer vision demos on TikTok and demos of hand-gesture controlled spells in magic games, so I wanted to see what the beginning stages of such projects would look like. The biggest surprise was that feature engineering mattered more than the neural network.
+I'm a data science student at UCSD, and I wanted to learn ML by building something I could physically interact with, rather than just analysis in a notebook. I've seen demos of computer vision on TikTok and hand-gesture controlled spells in magic games, so I wanted to see what the beginning stages of such projects would look like. The biggest surprise was that feature engineering mattered more than the neural network.
 
 ## How it works
 
